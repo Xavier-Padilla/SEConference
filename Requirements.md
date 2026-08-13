@@ -1,0 +1,8 @@
+# Requirimientos del Sistema 
+## Requirimientos Funcionales 
+RF-01. El sistema permitira registrar asistentes al congreso.
+RF-02. EL sistema permitira consultar las actividades disponibles.
+RF-03. El sistema permitira registrar un asistente a una actividad.
+## Requirimientos No Funcionales 
+RNF-01. La interfaz debera ser accesible desde un navegador web
+RNF-02. El sistema debera mantener la informacion de registro de manera persistente.
