@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     A([Inicio]) --> B[/Capturar datos del asistente/]
     B --> C{¿Datos completos?}
@@ -6,3 +7,5 @@ flowchart TD
     C -- No --> F[/Mostrar datos faltantes/]
     E --> G([Fin])
     F --> E
+
+```
