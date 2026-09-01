@@ -1,11 +1,17 @@
 ```mermaid
 flowchart TD
-    A([Inicio]) --> B[/Capturar datos del asistente/]
-    B --> C{¿Datos completos?}
-    C -- Si --> D[/Registrar Asistente/]
-    D --> E[/Mostrar Confirmación/]
-    C -- No --> F[/Mostrar datos faltantes/]
-    E --> G([Fin])
-    F --> E
+A([INICIO]) --> B[/Registrar/]
+    B --> C{¿Datos Completos?}
+    
+    C -- No --> D[/Mostrar Datos faltantes/]
+    D --> H([Fin])
+    
+    C -- Si --> E{¿El correo existe?}
+    
+    E -- Si --> F[/Advertencia/]
+    F --> H
+    
+    E -- No --> G[/Registro/]
+    G --> H
 
 ```
